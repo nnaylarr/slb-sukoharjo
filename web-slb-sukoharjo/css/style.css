@@ -1,0 +1,638 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#0a2b5f;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:yellow;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:white;
+}
+
+.hero h1{
+    font-size:40px;
+    color:#0a2b5f;
+}
+
+.hero h2{
+    margin-top:10px;
+    font-size:32px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:18px;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.mars-kepsek{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:30px;
+
+    padding:60px 8%;
+
+    align-items:flex-start;
+
+}
+
+.video{
+
+    flex:2;
+
+}
+
+.kepsek{
+
+    flex:1;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    text-align:center;
+
+}
+
+.kepsek img{
+
+    width:100%;
+
+    border-radius:10px;
+
+}
+
+.video iframe{
+
+    width:100%;
+
+    border-radius:12px;
+
+}
+/* KONTAK */
+
+.kontak{
+    background:#0a2b5f;
+    color:white;
+    padding:50px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.kontak h2{
+    margin-bottom:15px;
+}
+
+.kontak p{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#05142e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .mars-kepsek{
+        grid-template-columns:1fr;
+    }
+
+    .kontak{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+}
+/* ========================= */
+/* HALAMAN PROFIL */
+/* ========================= */
+
+.page-banner{
+    background:#0a2b5f;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.page-banner h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.visi-misi{
+    padding:50px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.visi,
+.misi{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.visi h2,
+.misi h2{
+    color:#0a2b5f;
+    margin-bottom:15px;
+}
+
+.misi ul{
+    padding-left:20px;
+}
+
+.misi li{
+    margin-bottom:10px;
+}
+
+.struktur{
+    padding:50px;
+    text-align:center;
+}
+
+.struktur h2{
+    margin-bottom:25px;
+    color:#0a2b5f;
+}
+
+.struktur img{
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.guru{
+    padding:50px;
+}
+
+.guru h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0a2b5f;
+}
+
+.guru-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.guru-card{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.guru-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.guru-card h3{
+    margin-top:15px;
+    padding:0 10px;
+}
+
+.guru-card p{
+    margin:10px 0 20px;
+    color:#666;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .visi-misi{
+        grid-template-columns:1fr;
+    }
+
+}
+/* ========================= */
+/* AKADEMIKA */
+/* ========================= */
+
+.kurikulum{
+    padding:50px;
+}
+
+.kurikulum h2{
+    text-align:center;
+    color:#0a2b5f;
+    margin-bottom:25px;
+}
+
+.kurikulum-box{
+    background:white;
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    line-height:1.8;
+}
+
+.fasilitas{
+    padding:50px;
+}
+
+.fasilitas h2{
+    text-align:center;
+    color:#0a2b5f;
+    margin-bottom:30px;
+}
+
+.fasilitas-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.fasilitas-card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.fasilitas-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.fasilitas-card h3{
+    margin:15px 0;
+}
+
+.fasilitas-card p{
+    padding:0 15px 20px;
+    color:#666;
+}
+/* ========================= */
+/* KESISWAAN */
+/* ========================= */
+
+.prestasi,
+.kegiatan,
+.ekskul{
+    padding:50px;
+}
+
+.prestasi h2,
+.kegiatan h2,
+.ekskul h2{
+    text-align:center;
+    color:#0a2b5f;
+    margin-bottom:30px;
+}
+
+/* PRESTASI */
+
+.prestasi-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.prestasi-card{
+    width:300px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* KEGIATAN */
+
+.kegiatan-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.kegiatan-card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.kegiatan-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.kegiatan-card h3{
+    padding:15px;
+}
+
+/* EKSKUL */
+
+.ekskul-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.ekskul-card{
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.ekskul-card h3{
+    margin-bottom:10px;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width: 200px;
+    height:70px;
+    object-fit:contain;
+}
+.hamburger{
+    display:none;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+}
+
+@media(max-width:500px){
+
+    .navbar{
+        flex-wrap:wrap;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .menu{
+        width:100%;
+        display:none;
+        flex-direction:column;
+        text-align:center;
+        margin-top:20px;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+
+}
+.slider{
+    position:relative;
+    height:400px;
+    overflow:hidden;
+    background:#0a2b5f;
+    color:white;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    text-align:center;
+    padding:20px;
+}
+
+.slide.active{
+    display:flex;
+}
+.slider{
+    position:relative;
+    height:400px;
+    overflow:hidden;
+    background:#0a2b5f;
+    color:white;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    text-align:center;
+    padding:20px;
+}
+
+.slide.active{
+    display:flex;
+}
+.berita{
+    padding: 60px 8%;
+    background: #fff;
+}
+
+.berita h2{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0B3B75;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 320px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 20px;
+}
+
+.card-body h3{
+    margin-bottom: 10px;
+}
+
+.btn-berita{
+    display: inline-block;
+    margin-top: 15px;
+    background: #0B3B75;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+/* ========================= */
+.statistik{
+
+    padding:60px 8%;
+
+    text-align:center;
+
+    background:#f7f9fc;
+
+}
+
+.statistik-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.stat-card{
+
+    width:220px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card .icon{
+
+    font-size:45px;
+
+}
+
+.stat-card h3{
+
+    color:#0B3B75;
+
+    font-size:38px;
+
+    margin:10px 0;
+
+}
